@@ -1,0 +1,1152 @@
+/* ============================================================
+   MOBILE.CSS — Capernaum Solutions
+   Responsive layer for tablet (≤1024px) and phone (≤640px).
+   Loaded AFTER global.css + styles.css, so every rule here is an
+   override for small screens only. Nothing in styles.css is edited.
+
+   Same theme everywhere:
+   - Gold accent:      #9b7b2d
+   - Ink/navy card bg: #0a0f1d / #0a1326
+   - Cream base:       #fafafa
+   - Display font:     Quicksand
+   - Body font:        Inter
+   ============================================================ */
+
+/* ---------------------------------------------------------
+   0. KILL THE FIXED 1440px CANVAS + JS SCALE
+   styles.css pins .capernoum-website to width:1440px and lets
+   scale-fix.js shrink it with a transform. On small screens we
+   want real responsive flow instead of a shrunk-down desktop,
+   so we cancel that here and let content reflow naturally.
+--------------------------------------------------------- */
+@media (max-width: 1024px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    .capernoum-website {
+        width: 100% !important;
+        max-width: 100% !important;
+        transform: none !important;
+        display: flex;
+        flex-direction: column;
+        overflow-x: hidden;
+    }
+
+    /* Every absolutely-positioned "page" becomes a normal block
+       that grows with its content instead of a fixed pixel height. */
+    .capernoum-website .desktop,
+    .capernoum-website .desktop-2,
+    .capernoum-website .desktop-3 {
+        position: relative;
+        width: 100%;
+        height: auto;
+        overflow: visible;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Any element inside those three sections that isn't given a
+       specific rule below still becomes flow-friendly rather than
+       pinned to a desktop coordinate. */
+    .capernoum-website .desktop>*,
+    .capernoum-website .desktop-2>*,
+    .capernoum-website .desktop-3>* {
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    /* Large decorative background blobs / gold subtract-shapes are
+       sized for a 1440px canvas and just look like broken smears on
+       a phone — hide the purely-decorative ones. Real photos keep
+       their own rules further down. */
+    .capernoum-website .subtract,
+    .capernoum-website .subtract-3,
+    .capernoum-website .subtract-6,
+    .capernoum-website .subtract-7,
+    .capernoum-website .subtract-8,
+    .capernoum-website .subtract-9,
+    .capernoum-website .subtract-10-bg,
+    .capernoum-website .subtract-11,
+    .capernoum-website .rectangle-5,
+    .capernoum-website .rectangle-6,
+    .capernoum-website .rectangle-7,
+    .capernoum-website .rectangle-8,
+    .capernoum-website .rectangle-12,
+    .capernoum-website .group,
+    .capernoum-website .group-2,
+    .capernoum-website .group-3,
+    .capernoum-website .group-4,
+    .capernoum-website .ellipse-10 {
+        display: none !important;
+    }
+}
+
+/* ============================================================
+   1. SECTION ONE — HERO
+   ============================================================ */
+@media (max-width: 1024px) {
+
+    .capernoum-website .desktop {
+        padding: 0 0 48px 0;
+        background-color: #fafafa;
+        gap: 0;
+    }
+
+    /* ---- top bar: logo + nav + CTA ---- */
+    .capernoum-website .capernaum {
+        order: 1;
+        width: 150px;
+        height: auto;
+        margin: 20px auto 8px 24px;
+        align-self: flex-start;
+    }
+
+    .capernoum-website .navbar {
+        order: 2;
+        width: 100%;
+        justify-content: center;
+        gap: 24px;
+        padding: 0 16px 10px;
+        flex-wrap: wrap;
+        margin-top: -46px;
+    }
+
+    .capernoum-website .text-wrapper-3,
+    .capernoum-website .text-wrapper-4 {
+        font-size: 15px;
+    }
+
+    .capernoum-website .div-wrapper {
+        order: 3;
+        align-self: center;
+        margin: 8px auto 20px;
+    }
+
+    /* ---- eyebrow badge ---- */
+    .capernoum-website .frame-5 {
+        order: 4;
+        align-self: center;
+        margin: 4px auto;
+    }
+
+    /* ---- headline + subhead ---- */
+    .capernoum-website .frame {
+        order: 5;
+        width: 100%;
+        max-width: 640px;
+        padding: 0 20px;
+        margin: 12px auto 0;
+        gap: 16px;
+    }
+
+    .capernoum-website .where-ambitious {
+        font-size: 40px;
+        line-height: 1.15;
+    }
+
+    .capernoum-website .div {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    /* ---- CTA buttons ---- */
+    .capernoum-website .frame-2 {
+        order: 6;
+        width: 100%;
+        justify-content: center;
+        gap: 16px;
+        margin: 24px auto 0;
+        flex-wrap: wrap;
+        padding: 0 20px;
+    }
+
+    .capernoum-website .frame-3,
+    .capernoum-website .frame-4 {
+        padding: 14px 22px;
+    }
+
+    /* ---- Growth Metrics card ---- */
+    .capernoum-website .frame-7 {
+        order: 7;
+        position: relative;
+        width: 90%;
+        max-width: 360px;
+        height: 300px;
+        margin: 40px auto 0;
+    }
+
+    /* ---- photo gallery: turn the scattered collage into a clean grid ---- */
+    .capernoum-website .rectangle-4,
+    .capernoum-website .rectangle-9,
+    .capernoum-website .rectangle-10,
+    .capernoum-website .rectangle-11,
+    .capernoum-website .subtract-2,
+    .capernoum-website .subtract-4,
+    .capernoum-website .subtract-5 {
+        order: 8;
+        position: relative;
+        width: 100%;
+        height: 220px;
+        margin: 0;
+        border-radius: 16px;
+        object-fit: cover;
+    }
+
+    .capernoum-website .rectangle-4,
+    .capernoum-website .rectangle-9,
+    .capernoum-website .rectangle-10,
+    .capernoum-website .rectangle-11,
+    .capernoum-website .subtract-2,
+    .capernoum-website .subtract-4,
+    .capernoum-website .subtract-5 {
+        display: inline-block;
+    }
+
+    /* wrap the gallery photos into a 2-column grid using a pseudo container trick:
+       since these are siblings (not wrapped), place them via CSS grid on the parent */
+    .capernoum-website .desktop {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-auto-flow: row;
+    }
+
+    .capernoum-website .rectangle-11 {
+        display: none;
+    }
+
+    /* thin strip photo, redundant on mobile */
+
+    /* ---- stat call-outs pinned on photos (98% / 120+ / 3x) ----
+       convert into a clean horizontal stat strip beneath the gallery */
+    .capernoum-website .frame-8,
+    .capernoum-website .frame-9,
+    .capernoum-website .frame-10 {
+        order: 9;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 33.33%;
+        padding: 16px 8px;
+        background: transparent;
+    }
+
+    .capernoum-website .frame-8 .text-wrapper-8,
+    .capernoum-website .frame-9 .text-wrapper-8,
+    .capernoum-website .frame-10 .text-wrapper-8 {
+        color: #9b7b2d;
+        font-size: 34px;
+    }
+
+    .capernoum-website .frame-8 .text-wrapper-9,
+    .capernoum-website .frame-9 .text-wrapper-9,
+    .capernoum-website .frame-10 .text-wrapper-9 {
+        color: #4a4a4a;
+        font-size: 13px;
+        white-space: normal;
+    }
+
+    /* wrap the three stat frames onto one row */
+    .capernoum-website .frame-8 {
+        order: 9;
+    }
+
+    .capernoum-website .frame-9 {
+        order: 9;
+    }
+
+    .capernoum-website .frame-10 {
+        order: 9;
+    }
+
+    /* captions that used to sit on top of photos — hide, info is
+       already carried by the stat strip / gallery */
+    .capernoum-website .text-wrapper-10,
+    .capernoum-website .p,
+    .capernoum-website .text-wrapper-13,
+    .capernoum-website .text-wrapper-14,
+    .capernoum-website .frame-15,
+    .capernoum-website .frame-16 {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .capernoum-website .where-ambitious {
+        font-size: 32px;
+    }
+
+    .capernoum-website .div {
+        font-size: 14px;
+        padding: 0 8px;
+    }
+
+    .capernoum-website .navbar {
+        gap: 16px;
+    }
+
+    .capernoum-website .text-wrapper-3,
+    .capernoum-website .text-wrapper-4 {
+        font-size: 13px;
+    }
+
+    .capernoum-website .frame-8,
+    .capernoum-website .frame-9,
+    .capernoum-website .frame-10 {
+        width: 100%;
+    }
+
+    .capernoum-website .frame-7 {
+        height: 260px;
+    }
+}
+
+/* ============================================================
+   2. SECTION TWO — WHAT WE DO / WHY CAPERNAUM / NUMBERS
+   ============================================================ */
+@media (max-width: 1024px) {
+
+    .capernoum-website .desktop-2 {
+        display: flex;
+        flex-direction: column;
+        padding: 64px 20px;
+        gap: 56px;
+        background-color: #fafafa;
+    }
+
+    /* ---- What we do ---- */
+    .capernoum-website .what-we-do {
+        order: 1;
+        position: relative;
+        top: auto;
+        left: auto;
+        text-align: center;
+        align-self: center;
+    }
+
+    .capernoum-website .we-don-t-offer {
+        order: 2;
+        position: relative;
+        width: 100%;
+        max-width: 640px;
+        align-self: center;
+        text-align: center;
+        font-size: 28px;
+        margin: 0;
+    }
+
+    .capernoum-website .group-5,
+    .capernoum-website .group-6,
+    .capernoum-website .group-7,
+    .capernoum-website .group-8,
+    .capernoum-website .group-9,
+    .capernoum-website .group-10 {
+        order: 3;
+        position: relative;
+        width: 100%;
+        height: 150px;
+        margin-bottom: 16px;
+    }
+
+    /* Capability cards: force them into a clean grid instead of
+       percentage-based absolute placement */
+    .capernoum-website .group-5,
+    .capernoum-website .group-6,
+    .capernoum-website .group-7,
+    .capernoum-website .group-8,
+    .capernoum-website .group-9,
+    .capernoum-website .group-10 {
+        display: grid;
+    }
+
+    .capernoum-website .rectangle-13 {
+        position: relative;
+        width: 100%;
+        height: 100%;
+    }
+
+    .capernoum-website .rectangle-14 {
+        top: 20px;
+        left: 20px;
+    }
+
+    .capernoum-website .text-wrapper-25,
+    .capernoum-website .text-wrapper-26,
+    .capernoum-website .text-wrapper-27,
+    .capernoum-website .text-wrapper-28,
+    .capernoum-website .text-wrapper-29,
+    .capernoum-website .text-wrapper-30 {
+        top: 90px;
+        left: 20px;
+        white-space: normal;
+        width: calc(100% - 40px);
+    }
+
+    /* wrap the six capability cards into a real 2-col grid on tablet */
+    .capernoum-website .desktop-2 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    /* ---- Why Capernaum ---- */
+    .capernoum-website .why-capernaum {
+        order: 4;
+        position: relative;
+        text-align: center;
+        justify-self: center;
+    }
+
+    .capernoum-website .built-differently {
+        order: 5;
+        position: relative;
+        width: 100%;
+        max-width: 640px;
+        justify-self: center;
+        text-align: center;
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .capernoum-website .group-11 {
+        order: 6;
+        position: relative;
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .capernoum-website .group-12,
+    .capernoum-website .group-13,
+    .capernoum-website .group-14,
+    .capernoum-website .group-15,
+    .capernoum-website .group-16 {
+        position: relative;
+        width: 100%;
+        height: 140px;
+        top: auto;
+        left: auto;
+    }
+
+    .capernoum-website .rectangle-15 {
+        width: 100%;
+        height: 100%;
+    }
+
+    .capernoum-website .rectangle-16,
+    .capernoum-website .rectangle-17 {
+        top: 18px;
+        left: 18px;
+    }
+
+    .capernoum-website .text-wrapper-31,
+    .capernoum-website .text-wrapper-33,
+    .capernoum-website .text-wrapper-35,
+    .capernoum-website .text-wrapper-36,
+    .capernoum-website .text-wrapper-37 {
+        top: 80px;
+        left: 18px;
+        white-space: normal;
+        width: calc(100% - 36px);
+    }
+
+    .capernoum-website .text-wrapper-32,
+    .capernoum-website .text-wrapper-34 {
+        top: 30px;
+        left: 32px;
+    }
+
+    /* ---- Numbers panel ---- */
+    .capernoum-website .group-wrapper {
+        order: 7;
+        position: relative;
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+        padding: 32px 16px;
+    }
+
+    .capernoum-website .group-17 {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .capernoum-website .the-capernaum {
+        position: relative;
+        left: auto;
+        text-align: center;
+        margin-bottom: 24px;
+    }
+
+    .capernoum-website .rectangle-18,
+    .capernoum-website .rectangle-19,
+    .capernoum-website .rectangle-20,
+    .capernoum-website .rectangle-21 {
+        position: relative;
+        width: 47%;
+        height: 160px;
+        top: auto;
+        left: auto;
+        display: inline-flex;
+    }
+
+    .capernoum-website .frame-17,
+    .capernoum-website .frame-18,
+    .capernoum-website .frame-19 {
+        display: none;
+    }
+
+    /* replaced by a clean stat grid below */
+
+    /* Simple, reliable stat grid replacing the collage of floating cards */
+    .capernoum-website .group-17 {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .capernoum-website .desktop-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .capernoum-website .group-5,
+    .capernoum-website .group-6,
+    .capernoum-website .group-7,
+    .capernoum-website .group-8,
+    .capernoum-website .group-9,
+    .capernoum-website .group-10 {
+        height: auto;
+        min-height: 140px;
+        padding: 20px;
+    }
+
+    .capernoum-website .we-don-t-offer,
+    .capernoum-website .built-differently {
+        font-size: 24px;
+    }
+}
+
+/* ============================================================
+   3. SECTION THREE — GROWTH ENGINE / TESTIMONIALS / CONTACT / FOOTER
+   ============================================================ */
+@media (max-width: 1024px) {
+
+    .capernoum-website .desktop-3 {
+        display: flex;
+        flex-direction: column;
+        padding: 64px 20px 40px;
+        gap: 56px;
+        background-color: #ffffff;
+    }
+
+    /* ---- Growth Engine phases ---- */
+    .capernoum-website .what-we-do-02 {
+        order: 1;
+        position: relative;
+        text-align: center;
+        align-self: center;
+    }
+
+    .capernoum-website .the-enterprise {
+        order: 2;
+        position: relative;
+        width: 100%;
+        text-align: center;
+        align-self: center;
+        color: #0a0f1d;
+        font-size: 28px;
+    }
+
+    .capernoum-website .the-enterprise .text-wrapper-42,
+    .capernoum-website .the-enterprise .text-wrapper-24 {
+        color: #0a0f1d;
+    }
+
+    .capernoum-website .text-wrapper-43 {
+        order: 3;
+        position: relative;
+        width: 100%;
+        text-align: center;
+        color: #6b6b6b;
+        font-size: 16px;
+        align-self: center;
+    }
+
+    .capernoum-website .group-18 {
+        order: 4;
+        position: relative;
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .capernoum-website .group-19,
+    .capernoum-website .group-20,
+    .capernoum-website .group-21,
+    .capernoum-website .group-22 {
+        position: relative;
+        width: 100%;
+        height: auto;
+        background-color: #0d1527;
+        border-radius: 16px;
+        padding: 24px;
+    }
+
+    .capernoum-website .rectangle-22 {
+        position: relative;
+        top: auto;
+        left: auto;
+        margin-bottom: 16px;
+    }
+
+    .capernoum-website .frame-27 {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        padding-left: 16px;
+    }
+
+    .capernoum-website .scale-accelerate,
+    .capernoum-website .expand-compound {
+        width: 100%;
+        margin: 0;
+    }
+
+    .capernoum-website .text-wrapper-46,
+    .capernoum-website .text-wrapper-47,
+    .capernoum-website .text-wrapper-48,
+    .capernoum-website .text-wrapper-49 {
+        position: relative;
+        top: auto;
+        left: auto;
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    /* ---- Testimonials ---- */
+    .capernoum-website .what-partners-say {
+        order: 5;
+        position: relative;
+        color: #0a0f1d;
+        align-self: center;
+    }
+
+    .capernoum-website .growth-stories-from {
+        order: 6;
+        position: relative;
+        width: 100%;
+        text-align: center;
+        align-self: center;
+        font-size: 26px;
+        color: #0a0f1d;
+    }
+
+    .capernoum-website .growth-stories-from .text-wrapper-42 {
+        color: #0a0f1d;
+    }
+
+    .capernoum-website .rectangle-23,
+    .capernoum-website .rectangle-24,
+    .capernoum-website .rectangle-25 {
+        order: 7;
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 260px;
+        top: auto;
+        left: auto;
+        padding: 24px;
+        margin-bottom: 20px;
+    }
+
+    .capernoum-website .capernaum-is-not-a,
+    .capernoum-website .we-entered-three-new,
+    .capernoum-website .what-sets-capernaum {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+    }
+
+    .capernoum-website .frame-29,
+    .capernoum-website .frame-31,
+    .capernoum-website .frame-32 {
+        position: relative;
+        top: auto;
+        left: auto;
+        margin-top: 16px;
+    }
+
+    /* Wrap each testimonial card + its quote + avatar into a visual
+       stack by placing the card behind its own text (they're already
+       adjacent siblings, order below keeps them paired) */
+    .capernoum-website .rectangle-23 {
+        order: 7;
+    }
+
+    .capernoum-website .capernaum-is-not-a {
+        order: 7;
+        margin-top: -230px;
+        padding: 24px;
+    }
+
+    .capernoum-website .frame-29 {
+        order: 7;
+        margin-bottom: 20px;
+    }
+
+    .capernoum-website .rectangle-24 {
+        order: 8;
+    }
+
+    .capernoum-website .we-entered-three-new {
+        order: 8;
+        margin-top: -230px;
+        padding: 24px;
+    }
+
+    .capernoum-website .frame-31 {
+        order: 8;
+        margin-bottom: 20px;
+    }
+
+    .capernoum-website .rectangle-25 {
+        order: 9;
+    }
+
+    .capernoum-website .what-sets-capernaum {
+        order: 9;
+        margin-top: -230px;
+        padding: 24px;
+    }
+
+    .capernoum-website .frame-32 {
+        order: 9;
+        margin-bottom: 20px;
+    }
+
+    /* ---- Contact / partner banner ---- */
+    .capernoum-website .partner-with-us {
+        order: 10;
+        position: relative;
+        text-align: center;
+        align-self: center;
+        margin-top: 20px;
+    }
+
+    .capernoum-website .subtract-10 {
+        display: none;
+    }
+
+    .capernoum-website .rectangle-26 {
+        order: 11;
+        position: relative;
+        width: 100%;
+        height: auto;
+        top: auto;
+        left: auto;
+        padding: 32px 24px;
+        mask-image: none;
+        -webkit-mask-image: none;
+        background: linear-gradient(160deg, rgba(10, 19, 38, 0.98) 0%, rgba(10, 19, 38, 0.9) 100%);
+    }
+
+    .capernoum-website .your-next-growth {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        font-size: 26px;
+        margin-bottom: 12px;
+    }
+
+    .capernoum-website .we-partner-with-a {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .capernoum-website .frame-33 {
+        position: relative;
+        top: auto;
+        left: auto;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* ---- Contact form ---- */
+    .capernoum-website .contact {
+        order: 12;
+        position: relative;
+        text-align: center;
+        align-self: center;
+        margin-top: 24px;
+    }
+
+    .capernoum-website .let-s-build-your {
+        order: 13;
+        position: relative;
+        width: 100%;
+        text-align: center;
+        align-self: center;
+        font-size: 26px;
+        color: #0a0f1d;
+    }
+
+    .capernoum-website .contact-details-container {
+        order: 14;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        max-width: 480px;
+        margin: 20px auto 32px;
+        padding: 0 16px;
+    }
+
+    .capernoum-website .contact-selective-text {
+        text-align: center;
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+    .capernoum-website .contact-info-list {
+        gap: 16px;
+    }
+
+    .capernoum-website .contact-info-item {
+        text-align: left;
+    }
+
+    .capernoum-website .rectangle-27 {
+        display: none;
+    }
+
+    .capernoum-website .rectangle-28 {
+        order: 15;
+        position: relative;
+        width: 100%;
+        height: auto;
+        top: auto;
+        left: auto;
+        border-radius: 20px;
+        padding: 24px 16px 32px;
+        background: #0a1326;
+    }
+
+    .capernoum-website .contact-form-container {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .capernoum-website .form-group.textarea-group {
+        grid-column: span 1;
+    }
+
+    .capernoum-website .submit-btn-framer {
+        grid-column: span 1;
+    }
+
+    /* ---- Footer ---- */
+    .capernoum-website .subtract-11 {
+        display: none;
+    }
+
+    .capernoum-website .capernaum-2 {
+        order: 16;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 160px;
+        margin: 32px auto 12px;
+    }
+
+    .capernoum-website .text-wrapper-57 {
+        order: 17;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        max-width: 420px;
+        margin: 0 auto 32px;
+        text-align: center;
+    }
+
+    .capernoum-website .frame-40 {
+        order: 18;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 32px;
+        padding: 0 8px;
+    }
+
+    .capernoum-website .frame-41,
+    .capernoum-website .frame-43 {
+        width: 45%;
+        min-width: 140px;
+    }
+
+    .capernoum-website .social-icons-row {
+        order: 19;
+        position: relative;
+        top: auto;
+        left: auto;
+        justify-content: center;
+        margin: 32px auto 0;
+    }
+
+    .capernoum-website .footer-bottom-bar {
+        order: 20;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        margin-top: 32px;
+        padding: 20px 16px;
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+}
+
+@media (max-width: 640px) {
+
+    .capernoum-website .the-enterprise,
+    .capernoum-website .growth-stories-from,
+    .capernoum-website .let-s-build-your {
+        font-size: 22px;
+    }
+
+    .capernoum-website .your-next-growth {
+        font-size: 22px;
+    }
+
+    .capernoum-website .frame-41,
+    .capernoum-website .frame-43 {
+        width: 100%;
+    }
+
+    .capernoum-website .rectangle-23,
+    .capernoum-website .rectangle-24,
+    .capernoum-website .rectangle-25 {
+        min-height: 220px;
+    }
+
+    .capernoum-website .capernaum-is-not-a,
+    .capernoum-website .we-entered-three-new,
+    .capernoum-website .what-sets-capernaum {
+        margin-top: -200px;
+        font-size: 15px;
+    }
+}
+
+/* ============================================================
+   4. FORM POLISH ON TOUCH DEVICES
+   iOS zooms in on inputs with a font-size under 16px — bump it
+   up on touch-sized screens to prevent the page from jumping.
+   ============================================================ */
+@media (max-width: 1024px) {
+
+    .capernoum-website .form-group input,
+    .capernoum-website .form-group select,
+    .capernoum-website .form-group textarea {
+        font-size: 16px;
+    }
+}
+
+/* ============================================================
+   5. FIX SM SMALL MOBILE SCREENS (<640px & <480px)
+   Remove negative margin overlaps, fix card deck heights & mobile grid
+   ============================================================ */
+
+@media (max-width: 640px) {
+
+    /* Stack cards cleanly without negative margin collisions */
+    .capernoum-website .capernaum-is-not-a,
+    .capernoum-website .we-entered-three-new,
+    .capernoum-website .what-sets-capernaum {
+        margin-top: 0 !important;
+        position: relative !important;
+        width: 100% !important;
+    }
+
+    .capernoum-website .rectangle-23,
+    .capernoum-website .rectangle-24,
+    .capernoum-website .rectangle-25 {
+        display: none !important;
+    }
+
+    .capernoum-website .group-5,
+    .capernoum-website .group-6,
+    .capernoum-website .group-7,
+    .capernoum-website .group-8,
+    .capernoum-website .group-9,
+    .capernoum-website .group-10 {
+        width: 100% !important;
+        margin: 0 0 12px 0 !important;
+    }
+
+    .capernoum-website .frame-41,
+    .capernoum-website .frame-43 {
+        width: 100% !important;
+    }
+
+    .capernoum-website .frame-7 {
+        width: 100% !important;
+        margin: 20px 0 !important;
+    }
+}
+
+/* ================================================================
+   STICKY TOP NAVIGATION BAR & TOGGLE MENU (MOBILE & TABLET)
+   ================================================================ */
+#mob-nav {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    background: rgba(10, 22, 40, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(155, 123, 45, 0.25);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.mob-nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    max-width: 100%;
+}
+
+.mob-logo {
+    height: 28px;
+    width: auto;
+    display: block;
+}
+
+.mob-hamburger {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 26px;
+    height: 19px;
+    padding: 0;
+    z-index: 10000;
+}
+
+.mob-hamburger span {
+    display: block;
+    width: 100%;
+    height: 2.5px;
+    background-color: #9b7b2d;
+    border-radius: 2px;
+    transition: all 0.3s ease-in-out;
+}
+
+.mob-hamburger--open span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.mob-hamburger--open span:nth-child(2) {
+    opacity: 0;
+}
+
+.mob-hamburger--open span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+.mob-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.3s ease, padding 0.3s ease;
+    opacity: 0;
+    background: #070e1b;
+    border-bottom: 1px solid rgba(155, 123, 45, 0.3);
+    padding: 0 24px;
+}
+
+.mob-menu--open {
+    max-height: 380px;
+    opacity: 1;
+    padding: 16px 24px 24px;
+}
+
+.mob-links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.mob-link {
+    font-family: 'Inter', Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    transition: color 0.2s ease;
+    display: block;
+}
+
+.mob-link:hover, .mob-link:active {
+    color: #9b7b2d;
+}
+
+.mob-cta {
+    display: block;
+    text-align: center;
+    background: #9b7b2d;
+    color: #ffffff;
+    font-family: 'Inter', Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.mob-cta:hover {
+    background: #b59136;
+}
+
+/* Hide static desktop in-page navbar on mobile/tablet screens in favor of sticky #mob-nav */
+@media (max-width: 1023px) {
+    .capernoum-website .navbar {
+        display: none !important;
+    }
+}

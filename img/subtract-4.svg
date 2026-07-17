@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 158" width="265" height="158" fill="none">
+<defs>
+  <linearGradient id="cyan-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#55E2F4" />
+    <stop offset="100%" stop-color="#007EB2" />
+  </linearGradient>
+</defs>
+<path d="M0 20C0 8.9543 8.95432 0 20 0H245C256.046 0 265 8.9543 265 20V95.2471C265 106.293 256.046 115.247 245 115.247H166.669C160.188 115.247 154.108 118.388 150.358 123.673L131.979 149.574C128.228 154.86 122.149 158 115.668 158H20C8.95432 158 0 149.046 0 138V20Z" fill="url(#cyan-grad)"></path>
+</svg>

@@ -1,0 +1,3168 @@
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0f1d;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #9b7b2d;
+    border-radius: 6px;
+    border: 3px solid #0a0f1d;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #836724;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+    height: fit-content;
+}
+
+.capernoum-website {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.capernoum-website .desktop {
+    height: 1575px;
+    background-color: #fafafa;
+    overflow: hidden;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+}
+
+.capernoum-website .subtract {
+    position: absolute;
+    top: -31%;
+    left: -3%;
+    width: 1650px;
+    height: 2000px;
+}
+
+.capernoum-website .rectangle {
+    position: absolute;
+    top: 892px;
+    left: -12px;
+    width: 1452px;
+    height: 192px;
+    background: linear-gradient(180deg,
+            rgba(255, 255, 255, 1) 0%,
+            rgba(249, 244, 255, 1) 100%);
+}
+
+.capernoum-website .frame {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    top: 233px;
+    left: calc(50.00% - 481px);
+}
+
+.capernoum-website .where-ambitious {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Quicksand-Light", Helvetica;
+    font-weight: 400;
+    color: transparent;
+    font-size: 74px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper {
+    font-weight: 300;
+    color: #000000;
+}
+
+.capernoum-website .span {
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #000000;
+}
+
+.capernoum-website .text-wrapper-2 {
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #9b7b2d;
+}
+
+.capernoum-website .div {
+    position: relative;
+    width: 885px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #929292;
+    font-size: 16px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .navbar {
+    display: inline-flex;
+    align-items: center;
+    gap: 48px;
+    position: absolute;
+    top: 56px;
+    left: 440px;
+    /* Aligned nicely to the left of center next to the slanted background */
+}
+
+.capernoum-website .text-wrapper-3 {
+    position: relative;
+    width: fit-content;
+    font-family: "Inter-SemiBold", Helvetica, sans-serif;
+    font-weight: 600;
+    color: #9b7b2d;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+    cursor: pointer;
+    padding-bottom: 4px;
+}
+
+/* Gold Indicator Half-Circle pointing downwards (rotated 180 deg) under Home */
+.capernoum-website .text-wrapper-3::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 5px;
+    background-color: #9b7b2d;
+    border-radius: 0 0 5px 5px;
+}
+
+.capernoum-website .text-wrapper-4 {
+    position: relative;
+    width: fit-content;
+    font-family: "Inter-Medium", Helvetica, sans-serif;
+    font-weight: 500;
+    color: #b2b2b2;
+    /* Premium gray as in the image */
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.capernoum-website .text-wrapper-4:hover {
+    color: #9b7b2d;
+}
+
+.capernoum-website .div-wrapper,
+.capernoum-website a.div-wrapper,
+.capernoum-website a.frame-3,
+.capernoum-website a.frame-4,
+.capernoum-website a.partner-with-us-wrapper,
+.capernoum-website a.frame-34 {
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+}
+
+.capernoum-website .div-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 47px;
+    left: 1170px;
+    background-color: #9b7b2d;
+    border-radius: 8px;
+    padding: 10px 24px;
+}
+
+.capernoum-website .div-wrapper:hover,
+.capernoum-website a.frame-3:hover,
+.capernoum-website a.partner-with-us-wrapper:hover {
+    background-color: #836724;
+    box-shadow: 0 6px 20px rgba(155, 123, 45, 0.35);
+}
+
+.capernoum-website a.frame-4:hover,
+.capernoum-website a.frame-34:hover {
+    background-color: rgba(155, 123, 45, 0.35);
+    border-color: #9b7b2d;
+}
+
+.capernoum-website .div-wrapper:active,
+.capernoum-website a.frame-3:active,
+.capernoum-website a.frame-4:active,
+.capernoum-website a.partner-with-us-wrapper:active,
+.capernoum-website a.frame-34:active {
+    transform: scale(0.97);
+}
+
+.capernoum-website .text-wrapper-5 {
+    position: relative;
+    width: fit-content;
+    font-family: "Inter-SemiBold", Helvetica, sans-serif;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .frame-2 {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    position: absolute;
+    top: 527px;
+    left: calc(50.00% - 247px);
+}
+
+.capernoum-website .frame-3 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 30px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #9b7b2d;
+    border-radius: 10px;
+}
+
+.capernoum-website .frame-4 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 30px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #9b7b2d1a;
+    border-radius: 10px;
+    border: 1px solid;
+    border-color: #9b7b2d80;
+}
+
+.capernoum-website .text-wrapper-6 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Inter-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #cbb57f;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .frame-5 {
+    justify-content: center;
+    gap: 4px;
+    padding: 6px 12px;
+    top: 201px;
+    left: calc(50.00% - 481px);
+    background-color: #9b7b2d08;
+    border-radius: 60px;
+    border: 1px solid;
+    border-color: #9b7b2d4c;
+    display: inline-flex;
+    align-items: center;
+    position: absolute;
+}
+
+.capernoum-website .frame-6 {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    aspect-ratio: 1;
+}
+
+.capernoum-website .vector {
+    position: absolute;
+    width: 90.00%;
+    height: 73.33%;
+    top: 26.67%;
+    left: 10.00%;
+}
+
+.capernoum-website .img {
+    position: absolute;
+    width: 40.00%;
+    height: 90.00%;
+    top: 10.00%;
+    left: 60.00%;
+}
+
+.capernoum-website .text-wrapper-7 {
+    position: relative;
+    width: fit-content;
+    font-family: "Inter-Light", Helvetica;
+    font-weight: 300;
+    color: #9b7b2d;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .capernaum {
+    position: absolute;
+    top: 2.5%;
+    left: 20px;
+    width: 214px;
+    height: 42px;
+    aspect-ratio: 5.09;
+    object-fit: cover;
+}
+
+.capernoum-website .frame-7 {
+    position: absolute;
+    top: 817px;
+    left: 20px;
+    width: 265px;
+    height: 419px;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+.capernoum-website .frame-7-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    pointer-events: none;
+    border-radius: 20px;
+    transform: scale(1.3);
+}
+
+.capernoum-website .rectangle-2 {
+    width: 32px;
+    height: 419px;
+    margin-left: -11px;
+    background: linear-gradient(344deg,
+            rgba(77, 68, 149, 1) 0%,
+            rgba(139, 125, 255, 1) 100%);
+}
+
+.capernoum-website .rectangle-3 {
+    width: 32px;
+    height: 419px;
+    background: linear-gradient(344deg,
+            rgba(77, 68, 149, 1) 0%,
+            rgba(139, 125, 255, 1) 100%);
+}
+
+.capernoum-website .rectangle-4 {
+    position: absolute;
+    top: 1106px;
+    left: 305px;
+    width: 265px;
+    height: 419px;
+    object-fit: cover;
+    border-radius: 20px 20px 0px 0px;
+
+}
+
+.capernoum-website .rectangle-5 {
+    position: absolute;
+    top: 1434px;
+    left: 305px;
+    width: 265px;
+    height: 91px;
+    background: linear-gradient(180deg,
+            rgba(217, 217, 217, 0) 0%,
+            rgba(250, 250, 250, 1) 55%);
+}
+
+.capernoum-website .rectangle-6 {
+    position: absolute;
+    top: 1434px;
+    left: 30px;
+    width: 265px;
+    height: 419px;
+    border-radius: 20px;
+    background: linear-gradient(180deg,
+            rgba(217, 201, 254, 1) 5%,
+            rgba(250, 250, 250, 0) 31%);
+}
+
+.capernoum-website .rectangle-7 {
+    position: absolute;
+    top: 1434px;
+    left: 580px;
+    width: 265px;
+    height: 419px;
+    border-radius: 20px;
+    background: linear-gradient(180deg,
+            rgba(183, 238, 245, 1) 0%,
+            rgba(250, 250, 250, 0) 32%);
+}
+
+.capernoum-website .rectangle-8 {
+    position: absolute;
+    top: 1434px;
+    left: 1130px;
+    width: 265px;
+    height: 419px;
+    border-radius: 20px;
+    background: linear-gradient(180deg,
+            rgba(224, 199, 163, 1) 0%,
+            rgba(250, 250, 250, 0) 31%);
+}
+
+.capernoum-website .rectangle-9 {
+    position: absolute;
+    top: 995px;
+    left: 580px;
+    width: 265px;
+    height: 419px;
+    border-radius: 20px 20px 20px 20px;
+
+    object-fit: cover;
+}
+
+.capernoum-website .rectangle-10 {
+    position: absolute;
+    top: 1106px;
+    left: 855px;
+    width: 265px;
+    height: 419px;
+    object-fit: cover;
+}
+
+.capernoum-website .rectangle-11 {
+    position: absolute;
+    top: 805px;
+    left: 580px;
+    width: 265px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 20px 20px 20px 20px;
+}
+
+.capernoum-website .subtract-2 {
+    position: absolute;
+    top: 667px;
+    left: 305px;
+    width: 265px;
+    height: 419px;
+    object-fit: cover;
+}
+
+.capernoum-website .subtract-3 {
+    position: absolute;
+    top: 1256px;
+    left: 30px;
+    width: 265px;
+    height: 158px;
+}
+
+.capernoum-website .subtract-4 {
+    position: absolute;
+    top: 667px;
+    left: 855px;
+    width: 265px;
+    height: 419px;
+    object-fit: cover;
+}
+
+.capernoum-website .frame-8 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: 962px;
+    left: 875px;
+}
+
+.capernoum-website .text-wrapper-8 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 64px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-9 {
+    font-family: Helvetica;
+    font-weight: 400;
+    font-size: 20px;
+    white-space: nowrap;
+    position: relative;
+    width: fit-content;
+    color: #ffffff;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .subtract-5 {
+    position: absolute;
+    top: 817px;
+    left: 1130px;
+    width: 265px;
+    border-radius: 20px 20px 20px 20px;
+    height: 419px;
+    object-fit: cover;
+}
+
+.capernoum-website .subtract-6 {
+    position: absolute;
+    top: 1256px;
+    left: 1130px;
+    width: 265px;
+    height: 158px;
+}
+
+.capernoum-website .frame-9 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: 962px;
+    left: 325px;
+}
+
+.capernoum-website .text-wrapper-10 {
+    position: absolute;
+    top: 1126px;
+    left: 325px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .p {
+    position: absolute;
+    top: 1160px;
+    left: 325px;
+    width: 226px;
+    font-family: "Inter-Light", Helvetica;
+    font-weight: 300;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-11 {
+    position: absolute;
+    top: 54px;
+    left: 20px;
+    width: 225px;
+    font-family: "Inter-Light", Helvetica;
+    font-weight: 300;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-12 {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .text-wrapper-13 {
+    position: absolute;
+    top: 931px;
+    left: 600px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .frame-10 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: 1290px;
+    left: 600px;
+}
+
+.capernoum-website .text-wrapper-14 {
+    position: absolute;
+    top: 1192px;
+    left: 1150px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .frame-11 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    position: absolute;
+    top: 325px;
+    left: 16px;
+    background-color: #ffffff2b;
+    border-radius: 60px;
+    backdrop-filter: blur(25.85px) brightness(100%) blur(16.5px) brightness(100.0%) saturate(92.0%);
+    -webkit-backdrop-filter: blur(25.85px) brightness(100%) blur(16.5px) brightness(100.0%) saturate(92.0%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        inset 0 -1px 11px rgba(0, 0, 0, 0.2);
+}
+
+.capernoum-website .text-wrapper-15 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Inter-Light", Helvetica;
+    font-weight: 300;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .badge-icon {
+    width: 14px;
+    height: 14px;
+    color: #ffffff;
+    opacity: 0.9;
+    flex-shrink: 0;
+}
+
+.capernoum-website .frame-12 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    position: absolute;
+    top: 260px;
+    right: 16px;
+    left: auto;
+    background-color: #ffffff2b;
+    border-radius: 60px;
+    backdrop-filter: blur(25.85px) brightness(100%) blur(16.5px) brightness(100.0%) saturate(92.0%);
+    -webkit-backdrop-filter: blur(25.85px) brightness(100%) blur(16.5px) brightness(100.0%) saturate(92.0%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        inset 0 -1px 11px rgba(0, 0, 0, 0.2);
+}
+
+.capernoum-website .frame-13 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    position: absolute;
+    top: 195px;
+    left: 16px;
+    right: auto;
+    background-color: #ffffff2b;
+    border-radius: 60px;
+    backdrop-filter: blur(25.85px) brightness(100%) blur(16.5px) brightness(100.0%) saturate(92.0%);
+    -webkit-backdrop-filter: blur(25.85px) brightness(100%) blur(16.5px) brightness(100.0%) saturate(92.0%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        inset 0 -1px 11px rgba(0, 0, 0, 0.2);
+}
+
+.capernoum-website .frame-14 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    position: absolute;
+    top: 130px;
+    right: 16px;
+    left: auto;
+    background-color: #ffffff2b;
+    border-radius: 60px;
+    backdrop-filter: blur(25.85px) brightness(100%) blur(16.5px) brightness(100.0%) saturate(92.0%);
+    -webkit-backdrop-filter: blur(25.85px) brightness(100%) blur(16.5px) brightness(100.0%) saturate(92.0%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        inset 0 -1px 11px rgba(0, 0, 0, 0.2);
+}
+
+.capernoum-website .rectangle-12 {
+    position: absolute;
+    top: 1434px;
+    left: 855px;
+    width: 265px;
+    height: 91px;
+    border-radius: 0px 0px 0px 0px;
+    background: linear-gradient(180deg,
+            rgba(217, 217, 217, 0) 0%,
+            rgba(250, 250, 250, 1) 55%);
+}
+
+.capernoum-website .group {
+    position: absolute;
+    top: 1266px;
+    left: 1241px;
+    width: 159px;
+    height: 84px;
+}
+
+.capernoum-website .ellipse {
+    position: absolute;
+    top: 8px;
+    left: 0;
+    width: 16px;
+    height: 33px;
+}
+
+.capernoum-website .ellipse-2 {
+    position: absolute;
+    top: 0;
+    left: 88px;
+    width: 16px;
+    height: 33px;
+}
+
+.capernoum-website .ellipse-3 {
+    position: absolute;
+    top: 51px;
+    left: 3px;
+    width: 16px;
+    height: 33px;
+}
+
+.capernoum-website .ellipse-4 {
+    position: absolute;
+    top: 43px;
+    left: 91px;
+    width: 16px;
+    height: 33px;
+}
+
+.capernoum-website .ellipse-5 {
+    position: absolute;
+    top: 17px;
+    left: 38px;
+    width: 16px;
+    height: 33px;
+}
+
+.capernoum-website .ellipse-6 {
+    position: absolute;
+    top: 9px;
+    left: 126px;
+    width: 16px;
+    height: 33px;
+}
+
+.capernoum-website .group-2 {
+    position: absolute;
+    top: 1334px;
+    left: 1177px;
+    width: 71px;
+    height: 76px;
+}
+
+.capernoum-website .ellipse-7 {
+    position: absolute;
+    top: 0;
+    left: 38px;
+    width: 16px;
+    height: 33px;
+}
+
+.capernoum-website .ellipse-8 {
+    position: absolute;
+    top: 43px;
+    left: 35px;
+    width: 16px;
+    height: 33px;
+}
+
+.capernoum-website .ellipse-9 {
+    position: absolute;
+    top: 9px;
+    left: 0;
+    width: 16px;
+    height: 33px;
+}
+
+.capernoum-website .frame-15 {
+    display: flex;
+    flex-direction: column;
+    width: 170px;
+    align-items: flex-start;
+    position: absolute;
+    top: 1276px;
+    left: 1150px;
+}
+
+.capernoum-website .text-wrapper-16 {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-17 {
+    align-self: stretch;
+    color: #ffffff;
+    position: relative;
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 64px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .group-3 {
+    position: absolute;
+    top: 1264px;
+    left: 137px;
+    width: 158px;
+    height: 150px;
+}
+
+.capernoum-website .vector-2 {
+    position: absolute;
+    top: 30px;
+    left: -1px;
+    width: 155px;
+    height: 120px;
+}
+
+.capernoum-website .vector-3 {
+    position: absolute;
+    top: 0;
+    left: 8px;
+    width: 150px;
+    height: 146px;
+}
+
+.capernoum-website .group-4 {
+    position: absolute;
+    top: 1256px;
+    left: 173px;
+    width: 86px;
+    height: 49px;
+    transform: rotate(180deg);
+}
+
+.capernoum-website .vector-4 {
+    position: absolute;
+    top: 0;
+    left: -1px;
+    width: 85px;
+    height: 39px;
+    transform: rotate(-180deg);
+}
+
+.capernoum-website .vector-5 {
+    position: absolute;
+    top: 1px;
+    left: 4px;
+    width: 82px;
+    height: 48px;
+    transform: rotate(-180deg);
+}
+
+.capernoum-website .frame-16 {
+    display: flex;
+    flex-direction: column;
+    width: 95px;
+    align-items: flex-start;
+    position: absolute;
+    top: 1320px;
+    left: 50px;
+}
+
+.capernoum-website .text-wrapper-18 {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 40px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-19 {
+    position: relative;
+    align-self: stretch;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .ellipse-10 {
+    display: none;
+    /* Hide duplicate gold half-dot image asset */
+}
+
+.capernoum-website .desktop-2 {
+    height: 2029px;
+    background-color: #fafafa;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+}
+
+.capernoum-website .subtract-7 {
+    position: absolute;
+    top: 450px;
+    left: -3%;
+    width: 1650px;
+    height: 2000px;
+}
+
+.capernoum-website .we-don-t-offer {
+    position: absolute;
+    top: 179px;
+    left: calc(50.00% - 630px);
+    width: 1260px;
+    font-family: "Quicksand-Light", Helvetica;
+    font-weight: 400;
+    color: transparent;
+    font-size: 48px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-20 {
+    font-weight: 300;
+    color: #5b5b5b;
+}
+
+.capernoum-website .text-wrapper-21 {
+    font-family: "Quicksand-Medium", Helvetica;
+    font-weight: 500;
+    color: #000000;
+}
+
+.capernoum-website .text-wrapper-22 {
+    font-family: "Quicksand-Regular", Helvetica;
+    color: #5b5b5b;
+}
+
+.capernoum-website .built-differently {
+    position: absolute;
+    top: 1134px;
+    left: calc(50.00% - 630px);
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: transparent;
+    font-size: 48px;
+    letter-spacing: 0;
+    line-height: 1.25;
+}
+
+.capernoum-website .text-wrapper-23 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+}
+
+.capernoum-website .text-wrapper-24 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: rgba(155, 123, 45, 1);
+}
+
+.capernoum-website .what-we-do {
+    position: absolute;
+    top: 5%;
+    left: 90px;
+    font-family: Helvetica;
+    font-weight: 500;
+    color: #000000;
+    font-size: 1.2rem;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .what-we-do-02 {
+    position: absolute;
+    top: -3%;
+    left: 90px;
+    font-family: Helvetica;
+    font-weight: 500;
+    color: #000000;
+    font-size: 1.2rem;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .why-capernaum {
+    position: absolute;
+    top: 989px;
+    left: 90px;
+    font-family: Helvetica;
+    font-weight: 500;
+    color: #000000;
+    font-size: 1.2rem;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-5 {
+    position: absolute;
+    width: 18.40%;
+    height: 5.62%;
+    top: 23.61%;
+    left: 15.69%;
+}
+
+.capernoum-website .group-5,
+.capernoum-website .group-6,
+.capernoum-website .group-7,
+.capernoum-website .group-8,
+.capernoum-website .group-9,
+.capernoum-website .group-10 {
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    cursor: pointer;
+}
+
+.capernoum-website .rectangle-13 {
+    position: absolute;
+    width: 99.25%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: #ffffff;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.capernoum-website .group-5:hover .rectangle-13,
+.capernoum-website .group-6:hover .rectangle-13,
+.capernoum-website .group-7:hover .rectangle-13,
+.capernoum-website .group-8:hover .rectangle-13,
+.capernoum-website .group-9:hover .rectangle-13,
+.capernoum-website .group-10:hover .rectangle-13 {
+    border: 1.5px solid #9b7b2d;
+    box-shadow: 0 12px 30px rgba(155, 123, 45, 0.18);
+}
+
+.capernoum-website .rectangle-14 {
+    position: absolute;
+    width: 18.87%;
+    top: 16px;
+    left: 24px;
+    height: 50px;
+    background-color: #fff7ea;
+    border-radius: 10px;
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.capernoum-website .group-5:hover .rectangle-14,
+.capernoum-website .group-6:hover .rectangle-14,
+.capernoum-website .group-7:hover .rectangle-14,
+.capernoum-website .group-8:hover .rectangle-14,
+.capernoum-website .group-9:hover .rectangle-14,
+.capernoum-website .group-10:hover .rectangle-14 {
+    background-color: #9b7b2d;
+    transform: scale(1.05);
+}
+
+.capernoum-website .capability-icon {
+    width: 24px;
+    height: 24px;
+    stroke: #9b7b2d;
+    transition: stroke 0.3s ease;
+}
+
+.capernoum-website .group-5:hover .capability-icon,
+.capernoum-website .group-6:hover .capability-icon,
+.capernoum-website .group-7:hover .capability-icon,
+.capernoum-website .group-8:hover .capability-icon,
+.capernoum-website .group-9:hover .capability-icon,
+.capernoum-website .group-10:hover .capability-icon {
+    stroke: #ffffff;
+}
+
+.capernoum-website .text-wrapper-25 {
+    position: absolute;
+    width: 67.92%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-6 {
+    position: absolute;
+    width: 18.40%;
+    height: 5.62%;
+    top: 23.61%;
+    left: 40.90%;
+}
+
+.capernoum-website .text-wrapper-26 {
+    position: absolute;
+    width: 79.62%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-7 {
+    position: absolute;
+    width: 18.40%;
+    height: 5.62%;
+    top: 23.61%;
+    left: 66.11%;
+}
+
+.capernoum-website .text-wrapper-27 {
+    position: absolute;
+    width: 69.06%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    white-space: nowrap;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .group-8 {
+    position: absolute;
+    width: 18.40%;
+    height: 5.62%;
+    top: 34.15%;
+    left: 15.69%;
+}
+
+.capernoum-website .text-wrapper-28 {
+    position: absolute;
+    width: 64.15%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    white-space: nowrap;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .group-9 {
+    position: absolute;
+    width: 18.40%;
+    height: 5.62%;
+    top: 34.15%;
+    left: 40.90%;
+}
+
+.capernoum-website .text-wrapper-29 {
+    position: absolute;
+    width: 81.89%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-10 {
+    position: absolute;
+    width: 18.40%;
+    height: 5.62%;
+    top: 34.15%;
+    left: 66.11%;
+}
+
+.capernoum-website .text-wrapper-30 {
+    position: absolute;
+    width: 71.32%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-11 {
+    position: absolute;
+    width: 690px;
+    height: 382px;
+    top: 1393px;
+    left: 90px;
+}
+
+.capernoum-website .group-12 {
+    position: absolute;
+    width: 49.13%;
+    height: 29.84%;
+    top: 0;
+    left: 0;
+}
+
+.capernoum-website .rectangle-15 {
+    position: absolute;
+    width: 98.82%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: #fffbf7;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.capernoum-website .rectangle-16 {
+    background-color: #fbf0d5;
+    position: absolute;
+    width: 14.75%;
+    top: 16px;
+    left: 24px;
+    height: 50px;
+    border-radius: 10px;
+    aspect-ratio: 1;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.capernoum-website .text-wrapper-31 {
+    position: absolute;
+    width: 82.89%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .text-wrapper-32 {
+    position: absolute;
+    width: 6.78%;
+    height: 17.54%;
+    top: 31px;
+    left: 37px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #9b7b2d;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.capernoum-website .group-13 {
+    position: absolute;
+    width: 49.13%;
+    height: 29.84%;
+    top: 35.08%;
+    left: 0;
+}
+
+.capernoum-website .rectangle-17 {
+    background-color: #fcf1d5;
+    position: absolute;
+    width: 14.75%;
+    top: 16px;
+    left: 24px;
+    height: 50px;
+    border-radius: 10px;
+    aspect-ratio: 1;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.capernoum-website .text-wrapper-33 {
+    position: absolute;
+    width: 91.74%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .text-wrapper-34 {
+    width: 6.78%;
+    height: 17.54%;
+    top: 31px;
+    left: 37px;
+    font-family: "Quicksand", sans-serif;
+    color: #9b7b2d;
+    position: absolute;
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.capernoum-website .group-14 {
+    position: absolute;
+    width: 49.13%;
+    height: 29.84%;
+    top: 0;
+    left: 51.45%;
+}
+
+.capernoum-website .text-wrapper-35 {
+    position: absolute;
+    width: 71.68%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-15 {
+    position: absolute;
+    width: 49.13%;
+    height: 29.84%;
+    top: 35.08%;
+    left: 51.45%;
+}
+
+.capernoum-website .text-wrapper-36 {
+    position: absolute;
+    width: 51.03%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-16 {
+    position: absolute;
+    width: 49.13%;
+    height: 29.84%;
+    top: 70.16%;
+    left: 0;
+}
+
+.capernoum-website .text-wrapper-37 {
+    position: absolute;
+    width: 49.56%;
+    height: 17.54%;
+    top: 76px;
+    left: 24px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #000000;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-12,
+.capernoum-website .group-13,
+.capernoum-website .group-14,
+.capernoum-website .group-15,
+.capernoum-website .group-16 {
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    cursor: pointer;
+}
+
+.capernoum-website .group-12:hover .rectangle-15,
+.capernoum-website .group-13:hover .rectangle-15,
+.capernoum-website .group-14:hover .rectangle-15,
+.capernoum-website .group-15:hover .rectangle-15,
+.capernoum-website .group-16:hover .rectangle-15 {
+    border: 1.5px solid #9b7b2d;
+    box-shadow: 0 12px 30px rgba(155, 123, 45, 0.18);
+}
+
+.capernoum-website .group-12:hover .rectangle-16,
+.capernoum-website .group-13:hover .rectangle-17,
+.capernoum-website .group-14:hover .rectangle-16,
+.capernoum-website .group-15:hover .rectangle-16,
+.capernoum-website .group-16:hover .rectangle-16 {
+    background-color: #9b7b2d;
+    transform: scale(1.05);
+}
+
+.capernoum-website .group-12:hover .text-wrapper-32,
+.capernoum-website .group-13:hover .text-wrapper-34,
+.capernoum-website .group-14:hover .text-wrapper-34,
+.capernoum-website .group-15:hover .text-wrapper-34,
+.capernoum-website .group-16:hover .text-wrapper-32 {
+    color: #ffffff !important;
+}
+
+.capernoum-website .group-wrapper {
+    position: absolute;
+    top: 1100px;
+    right: 0;
+    width: 550px;
+    height: 710px;
+    display: flex;
+    justify-content: center;
+    background-color: #fffbf7;
+    border-radius: 30px 0px 0px 30px;
+}
+
+.capernoum-website .group-17 {
+    margin-top: 60px;
+    width: 442px;
+    height: 590px;
+    margin-left: -23px;
+    position: relative;
+}
+
+.capernoum-website .the-capernaum {
+    position: absolute;
+    top: 0;
+    left: calc(50.00% - 221px);
+    font-family: "Quicksand-Regular", Helvetica;
+    font-weight: 400;
+    color: transparent;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .rectangle-18 {
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 191px;
+    height: 191px;
+    background-color: #fffbf8;
+    border-radius: 20px;
+    box-shadow: 8px 5px 27.9px #43403326;
+    aspect-ratio: 1;
+}
+
+.capernoum-website .rectangle-19 {
+    position: absolute;
+    top: 130px;
+    left: 249px;
+    width: 191px;
+    height: 191px;
+    background-color: #fffbf8;
+    border-radius: 20px;
+    box-shadow: 8px 5px 27.9px #43403326;
+    aspect-ratio: 1;
+}
+
+.capernoum-website .rectangle-20 {
+    position: absolute;
+    top: 339px;
+    left: 0;
+    width: 191px;
+    height: 191px;
+    background-color: #fffbf8;
+    border-radius: 20px;
+    box-shadow: 8px 5px 27.9px #43403326;
+    aspect-ratio: 1;
+}
+
+.capernoum-website .rectangle-21 {
+    position: absolute;
+    top: 399px;
+    left: 249px;
+    width: 191px;
+    height: 191px;
+    background-color: #fffbf8;
+    border-radius: 20px;
+    box-shadow: 8px 5px 27.9px #43403326;
+    aspect-ratio: 1;
+}
+
+.capernoum-website .frame-17 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 137px;
+    left: 18px;
+}
+
+.capernoum-website .text-wrapper-38 {
+    width: fit-content;
+    margin-top: -1px;
+    color: #9b7b2d;
+    text-align: center;
+    position: relative;
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 64px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-39 {
+    position: relative;
+    width: fit-content;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #000000;
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .frame-18 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 174px;
+    left: 279px;
+}
+
+.capernoum-website .frame-19 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 383px;
+    left: 17px;
+}
+
+.capernoum-website .frame-20 {
+    display: flex;
+    flex-direction: column;
+    width: 170px;
+    align-items: center;
+    position: absolute;
+    top: 443px;
+    left: 260px;
+}
+
+.capernoum-website .text-wrapper-40 {
+    align-self: stretch;
+    margin-top: -1px;
+    color: #9b7b2d;
+    text-align: center;
+    position: relative;
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 64px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-41 {
+    position: relative;
+    align-self: stretch;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #000000;
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+
+
+.capernoum-website .desktop-3 {
+    height: 3080px;
+    background-color: #ffffff;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+}
+
+.capernoum-website .subtract-8 {
+    position: absolute;
+    top: -18.6%;
+    left: -3%;
+    width: 1650px;
+    height: 2500px;
+}
+
+.capernoum-website .the-enterprise {
+    position: absolute;
+    top: 80px;
+    left: calc(50.00% - 630px);
+    width: 443px;
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    color: transparent;
+    font-size: 48px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-42 {
+    color: #ffffff;
+}
+
+.capernoum-website .text-wrapper-43 {
+    position: absolute;
+    top: 90px;
+    left: 553px;
+    width: 707px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #989898;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .group-18 {
+    position: absolute;
+    top: 300px;
+    left: 149px;
+    width: 1142px;
+    height: 267px;
+}
+
+.capernoum-website .group-19 {
+    position: absolute;
+    width: 22.68%;
+    top: 0;
+    left: 0;
+    height: 248px;
+}
+
+.capernoum-website .rectangle-22 {
+    position: absolute;
+    width: 19.31%;
+    top: 0;
+    left: 0;
+    height: 50px;
+    background-color: #9b7b2d;
+    border-radius: 10px;
+    aspect-ratio: 1;
+}
+
+.capernoum-website .frame-27 {
+    display: flex;
+    flex-direction: column;
+    width: 257px;
+    align-items: flex-start;
+    gap: 30px;
+    position: absolute;
+    top: 62px;
+    left: 0;
+    padding-left: 20px;
+}
+
+.capernoum-website .frame-27::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1.5px;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(155, 123, 45, 0) 0%, rgba(155, 123, 45, 1) 15%, rgba(155, 123, 45, 1) 85%, rgba(155, 123, 45, 0) 100%);
+    pointer-events: none;
+}
+
+.capernoum-website .frame-28 {
+    display: flex;
+    flex-direction: column;
+    width: 176px;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.capernoum-website .phase {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #9b7b2d;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.capernoum-website .text-wrapper-44 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-45 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    color: #b0b0b0;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 1.5;
+}
+
+.capernoum-website .text-wrapper-46 {
+    width: 8.49%;
+    height: 9.68%;
+    top: 5.24%;
+    left: 5.41%;
+    font-family: Helvetica;
+    color: #ffffff;
+    position: absolute;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-20 {
+    position: absolute;
+    width: 22.68%;
+    top: 0;
+    left: 25.83%;
+    height: 248px;
+}
+
+.capernoum-website .text-wrapper-47 {
+    width: 9.65%;
+    height: 9.68%;
+    top: 5.24%;
+    left: 4.63%;
+    font-family: Helvetica;
+    color: #ffffff;
+    position: absolute;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-21 {
+    position: absolute;
+    width: 22.68%;
+    top: 0;
+    left: 51.66%;
+    height: 248px;
+}
+
+.capernoum-website .scale-accelerate {
+    position: relative;
+    width: 186px;
+    margin-right: -10px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-48 {
+    width: 10.04%;
+    height: 9.68%;
+    top: 5.24%;
+    left: 4.63%;
+    font-family: Helvetica;
+    color: #ffffff;
+    position: absolute;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .group-22 {
+    position: absolute;
+    width: 22.68%;
+    top: 0;
+    left: 77.50%;
+    height: 267px;
+}
+
+.capernoum-website .expand-compound {
+    position: relative;
+    width: 218px;
+    margin-right: -42px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-49 {
+    width: 10.04%;
+    height: 8.99%;
+    top: 4.87%;
+    left: 4.63%;
+    font-family: Helvetica;
+    color: #ffffff;
+    position: absolute;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .what-partners-say {
+    position: absolute;
+    top: 690px;
+    left: 90px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .growth-stories-from {
+    position: absolute;
+    top: 760px;
+    left: calc(50.00% - 630px);
+    width: 550px;
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    color: transparent;
+    font-size: 48px;
+    letter-spacing: 0;
+    line-height: 1.2;
+}
+
+.capernoum-website .rectangle-23 {
+    position: absolute;
+    top: 970px;
+    left: 90px;
+    width: 385px;
+    height: 319px;
+    background-color: #4040408c;
+    border-radius: 30px;
+    backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+    -webkit-backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        inset 1px 0 0 rgba(255, 255, 255, 0.32),
+        inset 0 -1px 1px rgba(0, 0, 0, 0.13),
+        inset -1px 0 1px rgba(0, 0, 0, 0.11);
+}
+
+.capernoum-website .capernaum-is-not-a {
+    position: absolute;
+    top: 1000px;
+    left: 110px;
+    width: 344px;
+    font-family: Helvetica;
+    font-weight: 250;
+    color: #b7b7b7;
+    font-size: 1.15rem;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .frame-29 {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    position: absolute;
+    top: 1200px;
+    left: 110px;
+}
+
+.capernoum-website .ellipse-11 {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.capernoum-website .frame-30 {
+    display: flex;
+    flex-direction: column;
+    width: 218px;
+    align-items: flex-start;
+    gap: 6px;
+    position: relative;
+}
+
+.capernoum-website .text-wrapper-50 {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Inter-Medium", Helvetica;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .text-wrapper-51 {
+    position: relative;
+    align-self: stretch;
+    font-family: "Inter-Light", Helvetica;
+    font-weight: 300;
+    color: #c2c2c2;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .rectangle-24 {
+    left: 499px;
+    position: absolute;
+    top: 970px;
+    width: 385px;
+    height: 319px;
+    background-color: #4040408c;
+    border-radius: 30px;
+    backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+    -webkit-backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        inset 1px 0 0 rgba(255, 255, 255, 0.32),
+        inset 0 -1px 1px rgba(0, 0, 0, 0.13),
+        inset -1px 0 1px rgba(0, 0, 0, 0.11);
+}
+
+.capernoum-website .we-entered-three-new {
+    position: absolute;
+    top: 1000px;
+    left: 519px;
+    width: 344px;
+    font-family: Helvetica;
+    font-weight: 250;
+    color: #b7b7b7;
+    font-size: 1.15rem;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .rectangle-25 {
+    left: 908px;
+    position: absolute;
+    top: 970px;
+    width: 385px;
+    height: 319px;
+    background-color: #4040408c;
+    border-radius: 30px;
+    backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+    -webkit-backdrop-filter: blur(2px) brightness(100.0%) saturate(100.0%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        inset 1px 0 0 rgba(255, 255, 255, 0.32),
+        inset 0 -1px 1px rgba(0, 0, 0, 0.13),
+        inset -1px 0 1px rgba(0, 0, 0, 0.11);
+}
+
+.capernoum-website .what-sets-capernaum {
+    position: absolute;
+    top: 1000px;
+    left: 928px;
+    width: 344px;
+    font-family: Helvetica;
+    font-weight: 250;
+    color: #b7b7b7;
+    font-size: 1.15rem;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .frame-31 {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    position: absolute;
+    top: 1200px;
+    left: 519px;
+}
+
+.capernoum-website .frame-32 {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    position: absolute;
+    top: 1200px;
+    left: 928px;
+}
+
+.capernoum-website .subtract-9 {
+    position: absolute;
+    top: 1220px;
+    left: -3%;
+    width: 1650px;
+    height: 1900px;
+}
+
+.capernoum-website .partner-with-us {
+    position: absolute;
+    top: 1410px;
+    left: 90px;
+    font-family: Helvetica;
+    font-weight: 500;
+    color: #000000;
+    font-size: 1.2rem;
+    white-space: nowrap;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .contact {
+    position: absolute;
+    top: 1980px;
+    left: 90px;
+    font-family: Helvetica;
+    font-weight: 500;
+    color: #000000;
+    font-size: 1.2rem;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.capernoum-website .subtract-10-bg {
+    position: absolute;
+    top: 1530px;
+    left: 238px;
+    width: 965px;
+    height: 356px;
+}
+
+.capernoum-website .subtract-10 {
+    position: absolute;
+    top: 1530px;
+    left: 238px;
+    width: 965px;
+    height: 356px;
+    object-fit: cover;
+}
+
+.capernoum-website .rectangle-26 {
+    position: absolute;
+    top: 1530px;
+    left: 238px;
+    width: 900px;
+    height: 356px;
+    border-radius: 20px;
+    backdrop-filter: blur(18px) brightness(95%);
+    -webkit-backdrop-filter: blur(18px) brightness(95%);
+    background: linear-gradient(90deg,
+            rgba(10, 19, 38, 0.98) 0%,
+            rgba(10, 19, 38, 0.92) 35%,
+            rgba(10, 19, 38, 0.4) 65%,
+            rgba(10, 19, 38, 0) 90%);
+    mask-image: linear-gradient(to right, black 50%, transparent 85%);
+    -webkit-mask-image: linear-gradient(to right, black 50%, transparent 85%);
+}
+
+.capernoum-website .your-next-growth {
+    position: absolute;
+    top: 1564px;
+    left: 288px;
+    width: 520px;
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    color: transparent;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 1.25;
+}
+
+.capernoum-website .we-partner-with-a {
+    position: absolute;
+    top: 1680px;
+    left: 288px;
+    width: 520px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #d1d5db;
+    font-size: 1.2rem;
+    letter-spacing: 0;
+    line-height: 1.5;
+}
+
+.capernoum-website .contact-details-container {
+    position: absolute;
+    top: 2190px;
+    left: 90px;
+    width: 410px;
+    display: flex;
+    flex-direction: column;
+}
+
+.capernoum-website .contact-selective-text {
+    font-family: "Inter", Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 24px;
+    width: 100%;
+}
+
+.capernoum-website .contact-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.capernoum-website .contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.capernoum-website .contact-icon-box {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    background-color: rgba(155, 123, 45, 0.12);
+    border: 1px solid rgba(155, 123, 45, 0.25);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.capernoum-website .contact-info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.capernoum-website .contact-info-label {
+    font-family: "Inter", Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #9b7b2d;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.capernoum-website .contact-info-value {
+    font-family: "Inter", Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+    line-height: 1.4;
+}
+
+.capernoum-website .contact-info-link {
+    color: #0f172a;
+    transition: color 0.2s ease;
+}
+
+.capernoum-website .contact-info-link:hover {
+    color: #9b7b2d;
+}
+
+.capernoum-website .frame-33 {
+    gap: 30px;
+    top: 1805px;
+    left: 288px;
+    display: inline-flex;
+    align-items: center;
+    position: absolute;
+}
+
+.capernoum-website .partner-with-us-wrapper {
+    padding: 15px 27px;
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #9b7b2d;
+}
+
+.capernoum-website .text-wrapper-52 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Inter-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .frame-34 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 27px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: #9b7b2d4c;
+    border-radius: 10px;
+    border: 1px solid;
+    border-color: #ffffff80;
+}
+
+.capernoum-website .text-wrapper-53 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Inter-Medium", Helvetica;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.capernoum-website .let-s-build-your {
+    position: absolute;
+    top: 2050px;
+    left: calc(50.00% - 630px);
+    width: 380px;
+    font-family: "Quicksand-SemiBold", Helvetica;
+    font-weight: 600;
+    color: transparent;
+    font-size: 42px;
+    letter-spacing: 0;
+    line-height: 1.15;
+}
+
+.capernoum-website .rectangle-27-bg {
+    position: absolute;
+    top: 2050px;
+    left: 528px;
+    width: 912px;
+    height: 440px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.capernoum-website .rectangle-27 {
+    position: absolute;
+    top: 2050px;
+    left: 528px;
+    width: 912px;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.capernoum-website .rectangle-28 {
+    position: absolute;
+    top: 2050px;
+    left: 528px;
+    width: 912px;
+    height: 440px;
+    border-radius: 20px;
+    backdrop-filter: blur(18px) brightness(95%);
+    -webkit-backdrop-filter: blur(18px) brightness(95%);
+    background: linear-gradient(90deg,
+            rgba(10, 19, 38, 0.98) 0%,
+            rgba(10, 19, 38, 0.96) 80%,
+            rgba(10, 19, 38, 0.7) 95%,
+            rgba(10, 19, 38, 0.3) 100%);
+}
+
+.capernoum-website .contact-form-container {
+    position: absolute;
+    top: 2095px;
+    left: 568px;
+    width: 832px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    z-index: 10;
+}
+
+.capernoum-website .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.capernoum-website .form-group.textarea-group {
+    grid-column: span 2;
+}
+
+.capernoum-website .form-group label {
+    font-family: "Inter-SemiBold", Helvetica, sans-serif;
+    font-weight: 600;
+    color: #94a3b8;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+.capernoum-website .form-group input,
+.capernoum-website .form-group select {
+    width: 100%;
+    height: 42px;
+    padding: 8px 12px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    font-family: "Inter-Regular", Helvetica, sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.capernoum-website .form-group textarea {
+    width: 100%;
+    height: 90px;
+    padding: 8px 12px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    font-family: "Inter-Regular", Helvetica, sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    resize: none;
+}
+
+.capernoum-website .form-group input::placeholder,
+.capernoum-website .form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.capernoum-website .form-group input:hover,
+.capernoum-website .form-group textarea:hover,
+.capernoum-website .form-group select:hover {
+    border-color: rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.capernoum-website .form-group input:focus,
+.capernoum-website .form-group textarea:focus,
+.capernoum-website .form-group select:focus {
+    border-color: #9b7b2d;
+    background-color: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 0 3px rgba(155, 123, 45, 0.25);
+}
+
+.capernoum-website .form-group select option {
+    background-color: #0d1527;
+    color: #ffffff;
+}
+
+.capernoum-website .select-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.capernoum-website .select-wrapper::after {
+    content: '▼';
+    font-size: 8px;
+    color: rgba(255, 255, 255, 0.6);
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.capernoum-website .form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding-right: 30px;
+    cursor: pointer;
+}
+
+.capernoum-website .submit-btn-framer {
+    grid-column: span 3;
+    width: 100%;
+    height: 46px;
+    background-color: #9b7b2d;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-family: "Inter-SemiBold", Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(155, 123, 45, 0.2);
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.capernoum-website .submit-btn-framer:hover {
+    background-color: #836724;
+    box-shadow: 0 6px 16px rgba(155, 123, 45, 0.3);
+}
+
+.capernoum-website .submit-btn-framer:active {
+    transform: scale(0.98);
+}
+
+.capernoum-website .subtract-11 {
+    position: absolute;
+    top: 2570px;
+    left: -3%;
+    width: 105%;
+    height: 565px;
+    object-fit: fill;
+    transform: scaleX(1.15);
+}
+
+/* Social Media Icons Row */
+.capernoum-website .social-icons-row {
+    position: absolute;
+    top: 2935px;
+    left: 44px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.capernoum-website .social-icon-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    text-decoration: none;
+}
+
+.capernoum-website .social-icon-link svg {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+}
+
+.capernoum-website .social-icon-link:hover {
+    opacity: 0.85;
+}
+
+/* Footer Bottom Bar */
+.capernoum-website .footer-bottom-bar {
+    position: absolute;
+    top: 3020px;
+    left: 44px;
+    width: 1352px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-family: "Inter", Helvetica, sans-serif;
+    font-size: 15px;
+    color: #94a3b8;
+    z-index: 10;
+}
+
+.capernoum-website .footer-copyright {
+    color: #94a3b8;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+}
+
+.capernoum-website .footer-tagline {
+    color: #9b7b2d;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.capernoum-website .footer-attribution {
+    color: #94a3b8;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+}
+
+.capernoum-website .footer-attribution a {
+    color: #9b7b2d;
+    text-decoration: none !important;
+    font-weight: 600;
+    display: inline-block;
+    transition: color 0.25s ease, transform 0.25s ease, text-shadow 0.25s ease;
+}
+
+.capernoum-website .footer-attribution a:hover {
+    color: #ffffff;
+    text-decoration: none !important;
+    transform: translateY(-1px);
+    text-shadow: 0 0 10px rgba(155, 123, 45, 0.6);
+}
+
+.capernoum-website .capernaum-2 {
+    position: absolute;
+    top: 2665px;
+    left: 35px;
+    width: 316px;
+    height: 62px;
+    aspect-ratio: 5.09;
+    object-fit: cover;
+}
+
+.capernoum-website .text-wrapper-57 {
+    position: absolute;
+    top: 2825px;
+    left: 44px;
+    width: 380px;
+    font-family: Helvetica;
+    font-weight: 400;
+    color: #cccccc;
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: 1.6;
+}
+
+.capernoum-website .frame-40 {
+    display: inline-flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 100px;
+    position: absolute;
+    top: 2775px;
+    left: 603px;
+}
+
+.capernoum-website .frame-41 {
+    display: flex;
+    flex-direction: column;
+    width: 225px;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+}
+
+.capernoum-website .text-wrapper-58 {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1px;
+    font-family: "Inter-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 18px;
+    letter-spacing: 0.08em;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.capernoum-website .frame-42 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.capernoum-website .frame-43 {
+    display: flex;
+    flex-direction: column;
+    width: 161px;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+}
+
+.capernoum-website .text-wrapper-59,
+.capernoum-website .text-wrapper-60,
+.capernoum-website .text-wrapper-61,
+.capernoum-website .text-wrapper-62 {
+    position: relative;
+    width: fit-content;
+    font-family: Helvetica, sans-serif;
+    font-weight: 400;
+    color: #b7b7b7;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.3s cubic-bezier(0.25, 1, 0.5, 1), transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), text-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.capernoum-website .text-wrapper-59::before,
+.capernoum-website .text-wrapper-60::before,
+.capernoum-website .text-wrapper-61::before,
+.capernoum-website .text-wrapper-62::before {
+    content: '→';
+    font-size: 14px;
+    color: #9b7b2d;
+    opacity: 0;
+    width: 0;
+    transform: translateX(-10px);
+    transition: opacity 0.3s cubic-bezier(0.25, 1, 0.5, 1), transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), width 0.3s cubic-bezier(0.25, 1, 0.5, 1), margin-right 0.3s ease;
+    margin-right: 0px;
+    display: inline-block;
+}
+
+.capernoum-website .text-wrapper-59:hover::before,
+.capernoum-website .text-wrapper-60:hover::before,
+.capernoum-website .text-wrapper-61:hover::before,
+.capernoum-website .text-wrapper-62:hover::before {
+    opacity: 1;
+    width: 14px;
+    transform: translateX(0);
+    margin-right: 8px;
+}
+
+.capernoum-website .text-wrapper-59:hover,
+.capernoum-website .text-wrapper-60:hover,
+.capernoum-website .text-wrapper-61:hover,
+.capernoum-website .text-wrapper-62:hover {
+    color: #ffffff;
+    transform: translateX(6px);
+    text-shadow: 0 0 10px rgba(155, 123, 45, 0.4);
+}
+
+/* ===== NAVBAR MAIN — SLANTED 3D DESIGN ===== */
+.capernoum-website .navbar-main {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100px;
+    background: transparent;
+    z-index: 1000;
+    overflow: visible;
+}
+
+/* ===== BACKGROUND LAYERS ===== */
+.capernoum-website .navbar-bg-slanted {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    /* Soft drop-shadow along the entire bottom edge and slant of the navbar */
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.06)) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.03));
+}
+
+.capernoum-website .navbar-bg-slanted svg {
+    width: 100%;
+    height: 100px;
+    display: block;
+}
+
+.capernoum-website .navbar-path-mobile {
+    display: none;
+}
+
+.capernoum-website .navbar-path-desktop {
+    display: block;
+}
+
+/* ===== CONTENT LAYER (INTERACTIVE) ===== */
+.capernoum-website .navbar-content {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 6px 4% 0 3%;
+    /* added 6px top padding to shift logo and links slightly down */
+}
+
+.capernoum-website .navbar-logo {
+    display: flex;
+    align-items: center;
+    height: 72px;
+    /* reduced from 80px to match reduced right-side height */
+    width: 210px;
+    flex-shrink: 0;
+}
+
+.capernoum-website .navbar-logo-img {
+    height: 38px;
+    width: auto;
+    display: block;
+}
+
+.capernoum-website .navbar-right-area {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+    height: 72px;
+    /* reduced from 80px to match the 72px white bar height */
+    padding-left: 180px;
+    /* clears the slant curve */
+}
+
+/* Links Centered & Spaced */
+.capernoum-website .navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+.capernoum-website .nav-link,
+.capernoum-website .nav-link:visited {
+    text-decoration: none;
+    color: #b2b2b2;
+    /* premium light gray */
+    font-size: 18px;
+    /* slightly smaller for cleaner look */
+    /* increased from 16px */
+    font-family: "Inter-Medium", Helvetica, sans-serif;
+    font-weight: 500;
+    position: relative;
+    padding: 6px 0;
+    transition: color 0.25s ease;
+}
+
+.capernoum-website .nav-link:hover {
+    color: #9b7b2d;
+}
+
+.capernoum-website .nav-link--active,
+.capernoum-website .nav-link--active:visited {
+    color: #9b7b2d;
+    /* active golden brown */
+    font-family: "Inter-SemiBold", Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+/* Gold Indicator Half-Circle above active link (as requested) */
+.capernoum-website .nav-link--active::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: -10px;
+    /* perfectly placed above the text link */
+    transform: translateX(-50%);
+    width: 20px;
+    /* increased size */
+    height: 10px;
+    background-color: #9b7b2d;
+    border-radius: 0 0 10px 10px;
+    /* premium half-circle pointing downwards */
+}
+
+.capernoum-website .navbar-cta {
+    display: flex;
+    align-items: center;
+}
+
+.capernoum-website .btn-partner {
+    background-color: #9b7b2d;
+    color: #ffffff;
+    border: none;
+    padding: 12px 26px;
+    /* slightly smaller padding to match 18px font size */
+    /* slightly taller and wider */
+    border-radius: 8px;
+    /* rounded corners matching design */
+    font-family: "Inter-SemiBold", Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    /* slightly smaller for cleaner look */
+    /* increased from 16px */
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(155, 123, 45, 0.25);
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.capernoum-website .btn-partner:hover {
+    background-color: #7d6124;
+    box-shadow: 0 6px 16px rgba(155, 123, 45, 0.35);
+}
+
+/* ===== RESPONSIVE NAVBAR ===== */
+@media (max-width: 992px) {
+    .capernoum-website .navbar-path-desktop {
+        display: none;
+    }
+
+    .capernoum-website .navbar-path-mobile {
+        display: block;
+    }
+
+    .capernoum-website .navbar-logo {
+        width: 180px;
+    }
+
+    .capernoum-website .navbar-logo-img {
+        height: 30px;
+    }
+
+    .capernoum-website .navbar-right-area {
+        padding-left: 60px;
+    }
+
+    .capernoum-website .navbar-links {
+        gap: 20px;
+    }
+
+    .capernoum-website .nav-link {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .capernoum-website .navbar-main {
+        padding: 0 2%;
+    }
+
+    .capernoum-website .navbar-logo {
+        width: 150px;
+    }
+
+    .capernoum-website .navbar-logo-img {
+        height: 26px;
+    }
+
+    .capernoum-website .navbar-right-area {
+        padding-left: 40px;
+    }
+
+    .capernoum-website .navbar-links a:nth-child(n+3) {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .capernoum-website .navbar-logo {
+        width: 130px;
+    }
+
+    .capernoum-website .navbar-logo-img {
+        height: 22px;
+    }
+
+    .capernoum-website .navbar-links {
+        display: none;
+    }
+
+    .capernoum-website .navbar-right-area {
+        justify-content: flex-end;
+        padding-left: 0;
+    }
+}
+
+/* ============================================================
+   SCROLL & LOAD ANIMATIONS
+   Everything above this comment is unchanged from the original file.
+   This block only ADDS a reveal-on-scroll system + a hero load-in
+   system. No existing rule was edited.
+   ============================================================ */
+@media (prefers-reduced-motion: no-preference) {
+
+    /* Base: fade + slide up, triggered on scroll-into-view */
+    .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: opacity 0.8s cubic-bezier(0.25, 0.8, 0.25, 1),
+            transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+        will-change: opacity, transform;
+    }
+
+    .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* Variant: slide in from the left */
+    .reveal-left {
+        transform: translateX(-60px);
+    }
+
+    .reveal-left.is-visible {
+        transform: translateX(0);
+    }
+
+    /* Variant: slide in from the right */
+    .reveal-right {
+        transform: translateX(60px);
+    }
+
+    .reveal-right.is-visible {
+        transform: translateX(0);
+    }
+
+    /* Variant: gentle scale-in (used for cards/images) */
+    .reveal-scale {
+        transform: scale(0.85);
+    }
+
+    .reveal-scale.is-visible {
+        transform: scale(1);
+    }
+
+    /* Variant: pure fade, no movement (used for labels/logos) */
+    .reveal-fade {
+        transform: none;
+    }
+
+    .reveal-fade.is-visible {
+        transform: none;
+    }
+
+    /* Variant: bouncy pop, used only for buttons/CTAs */
+    .reveal-pop {
+        transform: scale(0.6);
+        transition: opacity 0.5s ease,
+            transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .reveal-pop.is-visible {
+        transform: scale(1);
+    }
+
+    /* Stagger helpers so grouped items don't all animate at once */
+    .reveal-delay-1 {
+        transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+        transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+        transition-delay: 0.3s;
+    }
+
+    .reveal-delay-4 {
+        transition-delay: 0.4s;
+    }
+
+    /* Hero content: plays once immediately on page load (NOT on scroll) */
+    .hero-init {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    .hero-init.hero-play {
+        animation: heroRise 0.9s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+    }
+
+    @keyframes heroRise {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
+
+/* Respect users who've asked for reduced motion: show everything, no animation */
+@media (prefers-reduced-motion: reduce) {
+
+    .reveal,
+    .reveal-left,
+    .reveal-right,
+    .reveal-scale,
+    .reveal-pop,
+    .hero-init {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE SCALE SYSTEM
+   Design baseline: 1440px wide.
+   On any viewport, the entire site scales proportionally
+   so the layout is always pixel-perfect — no coordinates change.
+   ============================================================ */
+
+/* Step 1 — Pin the inner wrapper to exactly 1440px.
+   This is the "canvas" that holds all absolute-positioned elements. */
+.capernoum-website {
+    width: 1440px !important;
+    transform-origin: top left;
+    /* JS (scale-fix.js) writes the actual scale value at runtime */
+}
+
+/* Step 2 — Outer shell matches the true viewport width so
+   the browser doesn't show a horizontal scrollbar. */
+body {
+    overflow-x: hidden;
+}
+
+/* Step 3 — On large monitors (> 1440px) allow natural growth */
+@media (min-width: 1441px) {
+    .capernoum-website {
+        width: 100% !important;
+        transform: none !important;
+        margin-bottom: 0 !important;
+    }
+}
+
+/* Back to Top Toggler Button (LG screens only) */
+.back-to-top-btn {
+    position: fixed;
+    bottom: 32px;
+    right: 32px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #9b7b2d;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(16px);
+    box-shadow: 0 8px 24px rgba(155, 123, 45, 0.35);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.back-to-top-btn.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.back-to-top-btn:hover {
+    background-color: #836724;
+    transform: translateY(-4px) scale(1.08);
+    box-shadow: 0 12px 28px rgba(155, 123, 45, 0.5);
+}
+
+.back-to-top-btn:active {
+    transform: translateY(-1px) scale(0.98);
+}
+
+@media (max-width: 1023px) {
+    .back-to-top-btn {
+        display: none !important;
+    }
+}
